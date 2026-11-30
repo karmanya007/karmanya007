@@ -15,7 +15,7 @@
   - 🐧 Operating system
   - 🤖 AI/ML/Deep Learning
   - 🐱‍💻 Penetration Testing
-- 🔭 I’m currently working on [create-my-firebase-app](https://github.com/karmanya007/create-my-firebase-app)
+- 🔭 I’m currently working on [Diaroma]([https://github.com/karmanya007/create-my-firebase-app](https://github.com/karmanya007/Diorama))
 - 🌱 I’m currently learning Javascript, C++ and Python
 - 💬 Ask me about anything
 - 📫 How to reach me: <karmanyasharma5@gmail.com>
